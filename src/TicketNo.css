@@ -1,0 +1,20 @@
+/* .ticketNo{
+    display: inline-block;
+    padding: 10px 24px;
+    background: linear-gradient(90deg, #ffb347 0%, #ffcc33 100%);
+    color: #222;
+    font-size: 1.2rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+    letter-spacing: 2px;
+    text-shadow: 0 1px 0 #fff8dc;
+
+    &:hover {
+        background: linear-gradient(90deg, #ffcc33 0%, #ffb347 100%);
+        transform: translateY(-2px) scale(1.03);
+    }
+} */
